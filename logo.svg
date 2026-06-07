@@ -1,54 +1,77 @@
-<svg width="380" height="160" viewBox="0 0 380 160" xmlns="http://www.w3.org/2000/svg">
-  <!-- Centered Logo Group -->
+<svg width="380" height="160"
+     viewBox="0 0 380 160"
+     xmlns="http://www.w3.org/2000/svg">
+
+  <!-- Rounded background -->
+  <rect
+      x="0"
+      y="0"
+      width="380"
+      height="160"
+      rx="10"
+      ry="10"
+      fill="#000000" />
+
+  <!-- Logo -->
   <g transform="translate(-82.5, -160)">
 
     <!-- E -->
-    <text x="120" y="300"
-          fill="#FFFFFF"
-          font-family="Georgia, Times New Roman, serif"
-          font-style="italic"
-          font-size="140"
-          font-weight="600">
+    <text
+        x="120"
+        y="300"
+        fill="#FFFFFF"
+        font-family="Georgia, Times New Roman, serif"
+        font-style="italic"
+        font-size="140"
+        font-weight="600">
       E
     </text>
 
     <!-- ² -->
-    <text x="225" y="215"
-          fill="#A371F7"
-          font-family="Georgia, Times New Roman, serif"
-          font-style="italic"
-          font-size="55"
-          font-weight="600">
+    <text
+        x="225"
+        y="215"
+        fill="#4FC3F7"
+        font-family="Georgia, Times New Roman, serif"
+        font-style="italic"
+        font-size="55"
+        font-weight="600">
       ²
     </text>
 
     <!-- a -->
-    <text x="230" y="300"
-          fill="#FFFFFF"
-          font-family="Georgia, Times New Roman, serif"
-          font-style="italic"
-          font-size="140"
-          font-weight="600">
+    <text
+        x="230"
+        y="300"
+        fill="#FFFFFF"
+        font-family="Georgia, Times New Roman, serif"
+        font-style="italic"
+        font-size="140"
+        font-weight="600">
       a
     </text>
 
     <!-- ² -->
-    <text x="315" y="240"
-          fill="#A371F7"
-          font-family="Georgia, Times New Roman, serif"
-          font-style="italic"
-          font-size="55"
-          font-weight="600">
+    <text
+        x="315"
+        y="240"
+        fill="#4FC3F7"
+        font-family="Georgia, Times New Roman, serif"
+        font-style="italic"
+        font-size="55"
+        font-weight="600">
       ²
     </text>
 
     <!-- C -->
-    <text x="335" y="300"
-          fill="#FFFFFF"
-          font-family="Georgia, Times New Roman, serif"
-          font-style="italic"
-          font-size="140"
-          font-weight="600">
+    <text
+        x="335"
+        y="300"
+        fill="#FFFFFF"
+        font-family="Georgia, Times New Roman, serif"
+        font-style="italic"
+        font-size="140"
+        font-weight="600">
       C
     </text>
 
